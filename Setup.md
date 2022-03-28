@@ -1,2 +1,2 @@
-## Prerequisites:
+## Dependencies
 1. Install PCL 1.12.0 from source https://github.com/PointCloudLibrary/pcl/releases according to instructions here https://pointclouds.org/documentation/tutorials/compiling_pcl_posix.html#stable
